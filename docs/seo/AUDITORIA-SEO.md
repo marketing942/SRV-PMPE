@@ -17,7 +17,7 @@ Relatório consolidado do ecossistema: [RELATORIO-GERAL-SEO-ECOSSISTEMA.md](RELA
 
 ## Finalidade e classificação
 
-- **Objetivo:** Vender ingressos (VIP R$ 167, Comum R$ 45, conforme `CONFIG.ingressos`) para a revisão presencial na véspera da prova da PMPE.
+- **Objetivo:** Vender ingressos (VIP R$ 167, Comum R$ 55, conforme `CONFIG.ingressos`) para a revisão presencial na véspera da prova da PMPE.
 - **Unidade de negócio:** CPPEM Concursos
 - **Público:** Candidatos à PMPE da região de Caruaru.
 - **Tipo de página:** Página de evento / venda.

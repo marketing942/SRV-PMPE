@@ -36,7 +36,7 @@
     ingressos: {
       comum: {
         produto: "Ingresso Comum — Super Revisão de Véspera PMPE",
-        preco: "R$ 45,00", precoDe: "R$ 100,00", off: "-55%",
+        preco: "R$ 55,00", precoDe: "R$ 100,00", off: "-45%",
         checkout: "https://checkout.cppem.com.br/pay/srv-pmpe-ingresso-comum"
       },
       vip: {
